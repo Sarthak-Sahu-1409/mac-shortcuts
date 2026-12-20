@@ -28,9 +28,5 @@ On a Mac laptop, hold <kbd>fn</kbd> with the F keys.
 | <kbd>Ctrl</kbd>&nbsp;<kbd>U</kbd> | Clear the line |
 | <kbd>Ctrl</kbd>&nbsp;<kbd>K</kbd> | Delete everything after the cursor |
 | <kbd>Ctrl</kbd>&nbsp;<kbd>Y</kbd> | Paste back what you deleted |
-| <kbd>Ctrl</kbd>&nbsp;<kbd>R</kbd> | Search your command history |
-| `sudo !!` | Rerun the last command with sudo |
 | <kbd>Ctrl</kbd>&nbsp;<kbd>L</kbd> | Clear the screen |
 | <kbd>Ctrl</kbd>&nbsp;<kbd>C</kbd> | Stop the program |
-| <kbd>Ctrl</kbd>&nbsp;<kbd>Z</kbd> | Pause the program (`fg` resumes it) |
-| <kbd>Ctrl</kbd>&nbsp;<kbd>D</kbd> | Log out |

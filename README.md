@@ -2,20 +2,13 @@
 
 ## IntelliJ IDEA
 
-On a Mac laptop, hold <kbd>fn</kbd> with the F keys.
-
 | Keys&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | What it does |
 | :--- | :--- |
-| <kbd>Cmd</kbd>&nbsp;<kbd>F8</kbd> | Toggle a breakpoint |
-| <kbd>Ctrl</kbd>&nbsp;<kbd>D</kbd> | Start debugging |
-| <kbd>F8</kbd> | Step over to the next line |
-| <kbd>F7</kbd> | Step into the method on this line |
-| <kbd>Shift</kbd>&nbsp;<kbd>F8</kbd> | Step out to the caller |
-| <kbd>Option</kbd>&nbsp;<kbd>F9</kbd> | Run to the cursor |
-| <kbd>Option</kbd>&nbsp;<kbd>F8</kbd> | Evaluate an expression |
-| <kbd>Option</kbd>&nbsp;<kbd>Cmd</kbd>&nbsp;<kbd>R</kbd> | Resume to the next breakpoint |
-| <kbd>Cmd</kbd>&nbsp;<kbd>B</kbd> | Go to the declaration |
-| <kbd>Option</kbd>&nbsp;<kbd>Cmd</kbd>&nbsp;<kbd>B</kbd> | Go to the implementation |
+| <kbd>Cmd</kbd>&nbsp;<kbd>B</kbd> | Go to where a function is defined |
+| <kbd>Option</kbd>&nbsp;<kbd>Cmd</kbd>&nbsp;<kbd>B</kbd> | Go to its implementations |
+| <kbd>Option</kbd>&nbsp;<kbd>F7</kbd> | Find everywhere it is used (hold <kbd>fn</kbd> on a laptop) |
+| <kbd>Ctrl</kbd>&nbsp;<kbd>Option</kbd>&nbsp;<kbd>H</kbd> | See which functions call it |
+| <kbd>Cmd</kbd>&nbsp;<kbd>Y</kbd> | Preview its code without leaving the file |
 
 ## Terminal
 

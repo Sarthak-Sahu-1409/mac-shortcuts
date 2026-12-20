@@ -2,10 +2,10 @@
 
 # ⌨️ Mac Shortcuts for Developers
 
-**Start with these 20: ten for debugging and reading code in IntelliJ IDEA, ten for the terminal.**
+**Start with these 23: 10 for debugging and reading code in IntelliJ IDEA, 13 for the terminal.**
 
 [![IntelliJ IDEA: 10 shortcuts](https://img.shields.io/badge/IntelliJ_IDEA-10_shortcuts-FE2857?style=for-the-badge&logo=intellijidea&logoColor=white)](#intellij-idea)
-[![Terminal: 10 shortcuts](https://img.shields.io/badge/Terminal-10_shortcuts-1A7F37?style=for-the-badge&logo=gnometerminal&logoColor=white)](#terminal)
+[![Terminal: 13 shortcuts](https://img.shields.io/badge/Terminal-13_shortcuts-1A7F37?style=for-the-badge&logo=gnometerminal&logoColor=white)](#terminal)
 
 </div>
 
@@ -52,20 +52,23 @@ Pause the program, walk through it line by line, and look at the real values.
 
 ## Terminal
 
-Fix commands faster and control what's running. These all use <kbd>⌃</kbd> Control, not <kbd>⌘</kbd> Command.
+Fix commands faster and control what's running. Most of these use <kbd>⌃</kbd> Control, not <kbd>⌘</kbd> Command.
 
 | # | Keys&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | What it does | When to use it |
 | :---: | :--- | :--- | :--- |
 | 1 | <kbd>⌃</kbd>&nbsp;<kbd>A</kbd> | **Jump to the start** | Fix the beginning of a long command |
 | 2 | <kbd>⌃</kbd>&nbsp;<kbd>E</kbd> | **Jump to the end** | Carry on typing after a fix |
-| 3 | <kbd>⌃</kbd>&nbsp;<kbd>W</kbd> | **Delete a word** | Remove the word before the cursor |
-| 4 | <kbd>⌃</kbd>&nbsp;<kbd>U</kbd> | **Clear the line** | Drop the command and start again |
-| 5 | <kbd>⌃</kbd>&nbsp;<kbd>Y</kbd> | **Paste it back** | Restore what <kbd>⌃</kbd>&nbsp;<kbd>W</kbd> or <kbd>⌃</kbd>&nbsp;<kbd>U</kbd> removed |
-| 6 | <kbd>⌃</kbd>&nbsp;<kbd>R</kbd> | **Search history** | Find an old command by typing part of it |
-| 7 | <kbd>⌃</kbd>&nbsp;<kbd>L</kbd> | **Clear the screen** | Tidy up without losing the line you're typing |
-| 8 | <kbd>⌃</kbd>&nbsp;<kbd>C</kbd> | **Stop the program** | Cancel a command that is stuck or too slow |
-| 9 | <kbd>⌃</kbd>&nbsp;<kbd>Z</kbd> | **Pause the program** | Type `fg` to carry on where it left off |
-| 10 | <kbd>⌃</kbd>&nbsp;<kbd>D</kbd> | **Log out** | Close the session when the line is empty |
+| 3 | <kbd>⌥</kbd>&nbsp;<kbd>Click</kbd> | **Move the cursor** | Go straight to the spot you click |
+| 4 | <kbd>⌃</kbd>&nbsp;<kbd>W</kbd> | **Delete a word** | Remove the word before the cursor |
+| 5 | <kbd>⌃</kbd>&nbsp;<kbd>U</kbd> | **Clear the line** | Drop the command and start again |
+| 6 | <kbd>⌃</kbd>&nbsp;<kbd>K</kbd> | **Delete to the end** | Remove everything after the cursor |
+| 7 | <kbd>⌃</kbd>&nbsp;<kbd>Y</kbd> | **Paste it back** | Restore what <kbd>⌃</kbd>&nbsp;<kbd>W</kbd>, <kbd>U</kbd> or <kbd>K</kbd> removed |
+| 8 | <kbd>⌃</kbd>&nbsp;<kbd>R</kbd> | **Search history** | Find an old command by typing part of it |
+| 9 | `sudo !!` | **Rerun with sudo** | Type this after a "permission denied" error |
+| 10 | <kbd>⌃</kbd>&nbsp;<kbd>L</kbd> | **Clear the screen** | Tidy up without losing the line you're typing |
+| 11 | <kbd>⌃</kbd>&nbsp;<kbd>C</kbd> | **Stop the program** | Cancel a command that is stuck or too slow |
+| 12 | <kbd>⌃</kbd>&nbsp;<kbd>Z</kbd> | **Pause the program** | Type `fg` to carry on where it left off |
+| 13 | <kbd>⌃</kbd>&nbsp;<kbd>D</kbd> | **Log out** | Close the session when the line is empty |
 
 ---
 

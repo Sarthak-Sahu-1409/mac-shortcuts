@@ -2,10 +2,10 @@
 
 # ⌨️ Mac Shortcuts for Developers
 
-**Start with these 20: ten for debugging and reading code in IntelliJ IDEA, ten for macOS itself.**
+**Start with these 20: ten for debugging and reading code in IntelliJ IDEA, ten for the terminal.**
 
 [![IntelliJ IDEA: 10 shortcuts](https://img.shields.io/badge/IntelliJ_IDEA-10_shortcuts-FE2857?style=for-the-badge&logo=intellijidea&logoColor=white)](#intellij-idea)
-[![macOS: 10 shortcuts](https://img.shields.io/badge/macOS-10_shortcuts-0071E3?style=for-the-badge&logo=apple&logoColor=white)](#macos)
+[![Terminal: 10 shortcuts](https://img.shields.io/badge/Terminal-10_shortcuts-1A7F37?style=for-the-badge&logo=gnometerminal&logoColor=white)](#terminal)
 
 </div>
 
@@ -15,7 +15,7 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Command | Option | Control | Shift | Function or Globe |
 
-Hold the symbol keys and tap the last key. For example, <kbd>⌘</kbd>&nbsp;<kbd>Tab</kbd> means hold Command and tap Tab.
+Hold the symbol keys and tap the last key. For example, <kbd>⌃</kbd>&nbsp;<kbd>A</kbd> means hold Control and tap A.
 
 ## IntelliJ IDEA
 
@@ -50,23 +50,25 @@ Pause the program, walk through it line by line, and look at the real values.
 > [!TIP]
 > Forgot a shortcut? Press <kbd>⇧</kbd> twice and type what you want to do, such as "evaluate expression". IntelliJ IDEA shows the matching action with its shortcut.
 
-## macOS
+## Terminal
+
+Fix commands faster and control what's running. These all use <kbd>⌃</kbd> Control, not <kbd>⌘</kbd> Command.
 
 | # | Keys&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | What it does | When to use it |
 | :---: | :--- | :--- | :--- |
-| 1 | <kbd>⌘</kbd>&nbsp;<kbd>Tab</kbd> | **Switch apps** | Jump between editor, browser and terminal |
-| 2 | <kbd>⌘</kbd>&nbsp;<kbd>&#96;</kbd> | **Switch windows** | Move between two projects in the same app |
-| 3 | <kbd>⌃</kbd>&nbsp;<kbd>Tab</kbd> | **Go to the next tab** | In browsers and Terminal. Add <kbd>⇧</kbd> to go back |
-| 4 | <kbd>⌘</kbd>&nbsp;<kbd>Space</kbd> | **Open Spotlight** | Open any app or file by typing its name |
-| 5 | <kbd>⌃</kbd>&nbsp;<kbd>←</kbd>&nbsp;/&nbsp;<kbd>→</kbd> | **Switch desktops** | Move between full-screen apps |
-| 6 | <kbd>⌘</kbd>&nbsp;<kbd>←</kbd>&nbsp;/&nbsp;<kbd>→</kbd> | **Go to line start or end** | Add <kbd>⇧</kbd> to select the text |
-| 7 | <kbd>⌥</kbd>&nbsp;<kbd>←</kbd>&nbsp;/&nbsp;<kbd>→</kbd> | **Move one word at a time** | Add <kbd>⇧</kbd> to select the text |
-| 8 | <kbd>⇧</kbd>&nbsp;<kbd>⌘</kbd>&nbsp;<kbd>4</kbd> | **Screenshot an area** | Add <kbd>⌃</kbd> to copy it instead of saving a file |
-| 9 | <kbd>⇧</kbd>&nbsp;<kbd>⌘</kbd>&nbsp;<kbd>.</kbd> | **Show or hide hidden files** | Find `.gitignore` or `.env` in Finder |
-| 10 | <kbd>⌥</kbd>&nbsp;<kbd>⌘</kbd>&nbsp;<kbd>Esc</kbd> | **Force quit an app** | Close an app that has frozen |
+| 1 | <kbd>⌃</kbd>&nbsp;<kbd>A</kbd> | **Jump to the start** | Fix the beginning of a long command |
+| 2 | <kbd>⌃</kbd>&nbsp;<kbd>E</kbd> | **Jump to the end** | Carry on typing after a fix |
+| 3 | <kbd>⌃</kbd>&nbsp;<kbd>W</kbd> | **Delete a word** | Remove the word before the cursor |
+| 4 | <kbd>⌃</kbd>&nbsp;<kbd>U</kbd> | **Clear the line** | Drop the command and start again |
+| 5 | <kbd>⌃</kbd>&nbsp;<kbd>Y</kbd> | **Paste it back** | Restore what <kbd>⌃</kbd>&nbsp;<kbd>W</kbd> or <kbd>⌃</kbd>&nbsp;<kbd>U</kbd> removed |
+| 6 | <kbd>⌃</kbd>&nbsp;<kbd>R</kbd> | **Search history** | Find an old command by typing part of it |
+| 7 | <kbd>⌃</kbd>&nbsp;<kbd>L</kbd> | **Clear the screen** | Tidy up without losing the line you're typing |
+| 8 | <kbd>⌃</kbd>&nbsp;<kbd>C</kbd> | **Stop the program** | Cancel a command that is stuck or too slow |
+| 9 | <kbd>⌃</kbd>&nbsp;<kbd>Z</kbd> | **Pause the program** | Type `fg` to carry on where it left off |
+| 10 | <kbd>⌃</kbd>&nbsp;<kbd>D</kbd> | **Log out** | Close the session when the line is empty |
 
 ---
 
 <div align="center">
-<sub>These are the default shortcuts in macOS and in IntelliJ IDEA's macOS keymap.<br>See the full lists from <a href="https://www.jetbrains.com/help/idea/reference-keymap-mac-default.html">JetBrains</a> and <a href="https://support.apple.com/en-us/102650">Apple</a>.</sub>
+<sub>These are the default shortcuts in IntelliJ IDEA's macOS keymap and in the Mac terminal.<br>See the full lists from <a href="https://www.jetbrains.com/help/idea/reference-keymap-mac-default.html">JetBrains</a> and <a href="https://support.apple.com/guide/terminal/trmlshtcts/mac">Apple</a>.</sub>
 </div>

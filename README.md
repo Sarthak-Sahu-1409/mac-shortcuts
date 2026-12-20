@@ -1,0 +1,72 @@
+<div align="center">
+
+# ⌨️ Mac Shortcuts for Developers
+
+**Start with these 20: ten for debugging and reading code in IntelliJ IDEA, ten for macOS itself.**
+
+[![IntelliJ IDEA: 10 shortcuts](https://img.shields.io/badge/IntelliJ_IDEA-10_shortcuts-FE2857?style=for-the-badge&logo=intellijidea&logoColor=white)](#intellij-idea)
+[![macOS: 10 shortcuts](https://img.shields.io/badge/macOS-10_shortcuts-0071E3?style=for-the-badge&logo=apple&logoColor=white)](#macos)
+
+</div>
+
+## Read the symbols
+
+| <kbd>⌘</kbd> | <kbd>⌥</kbd> | <kbd>⌃</kbd> | <kbd>⇧</kbd> | <kbd>fn</kbd> |
+| :---: | :---: | :---: | :---: | :---: |
+| Command | Option | Control | Shift | Function or Globe |
+
+Hold the symbol keys and tap the last key. For example, <kbd>⌘</kbd>&nbsp;<kbd>Tab</kbd> means hold Command and tap Tab.
+
+## IntelliJ IDEA
+
+Pause the program, walk through it line by line, and look at the real values.
+
+> [!IMPORTANT]
+> On Apple keyboards, the F keys control brightness, media and sound by default, so hold <kbd>fn</kbd> as well: <kbd>fn</kbd>&nbsp;<kbd>F8</kbd>.
+>
+> To use them without <kbd>fn</kbd>, open **System Settings → Keyboard → Keyboard Shortcuts → Function Keys** and turn on **Use F1, F2, etc. keys as standard function keys**.
+
+| # | Keys&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | What it does | When to use it |
+| :---: | :--- | :--- | :--- |
+| 1 | <kbd>⌘</kbd>&nbsp;<kbd>F8</kbd> | **Toggle a breakpoint** | Mark the line where the program should pause |
+| 2 | <kbd>⌃</kbd>&nbsp;<kbd>D</kbd> | **Start debugging** | Run the selected configuration in debug mode |
+| 3 | <kbd>F8</kbd> | **Step over** | Run this line and stop at the next one |
+| 4 | <kbd>F7</kbd> | **Step into** | Go inside the method called on this line |
+| 5 | <kbd>⇧</kbd>&nbsp;<kbd>F8</kbd> | **Step out** | Finish this method and return to its caller |
+| 6 | <kbd>⌥</kbd>&nbsp;<kbd>F9</kbd> | **Run to cursor** | Skip ahead to the line your cursor is on |
+| 7 | <kbd>⌥</kbd>&nbsp;<kbd>F8</kbd> | **Evaluate expression** | Check a value or try out code while paused |
+| 8 | <kbd>⌥</kbd>&nbsp;<kbd>⌘</kbd>&nbsp;<kbd>R</kbd> | **Resume** | Keep running until the next breakpoint |
+| 9 | <kbd>⌘</kbd>&nbsp;<kbd>B</kbd> | **Go to declaration** | See the definition. Press <kbd>⌘</kbd>&nbsp;<kbd>[</kbd> to go back |
+| 10 | <kbd>⌥</kbd>&nbsp;<kbd>⌘</kbd>&nbsp;<kbd>B</kbd> | **Go to implementation** | Jump from an interface to the code behind it |
+
+### Use them to read unfamiliar code
+
+1. Put the cursor on the first line you want to understand and press <kbd>⌘</kbd>&nbsp;<kbd>F8</kbd>.
+2. Press <kbd>⌃</kbd>&nbsp;<kbd>D</kbd> to start debugging. The program pauses when it reaches that line.
+3. Press <kbd>F8</kbd> to move one line at a time. Press <kbd>F7</kbd> to go inside a method and <kbd>⇧</kbd>&nbsp;<kbd>F8</kbd> to come back out.
+4. Press <kbd>⌥</kbd>&nbsp;<kbd>F8</kbd> to check a value.
+5. Press <kbd>⌥</kbd>&nbsp;<kbd>⌘</kbd>&nbsp;<kbd>R</kbd> to run on to the next breakpoint.
+
+> [!TIP]
+> Forgot a shortcut? Press <kbd>⇧</kbd> twice and type what you want to do, such as "evaluate expression". IntelliJ IDEA shows the matching action with its shortcut.
+
+## macOS
+
+| # | Keys&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | What it does | When to use it |
+| :---: | :--- | :--- | :--- |
+| 1 | <kbd>⌘</kbd>&nbsp;<kbd>Tab</kbd> | **Switch apps** | Jump between editor, browser and terminal |
+| 2 | <kbd>⌘</kbd>&nbsp;<kbd>&#96;</kbd> | **Switch windows** | Move between two projects in the same app |
+| 3 | <kbd>⌃</kbd>&nbsp;<kbd>Tab</kbd> | **Go to the next tab** | In browsers and Terminal. Add <kbd>⇧</kbd> to go back |
+| 4 | <kbd>⌘</kbd>&nbsp;<kbd>Space</kbd> | **Open Spotlight** | Open any app or file by typing its name |
+| 5 | <kbd>⌃</kbd>&nbsp;<kbd>←</kbd>&nbsp;/&nbsp;<kbd>→</kbd> | **Switch desktops** | Move between full-screen apps |
+| 6 | <kbd>⌘</kbd>&nbsp;<kbd>←</kbd>&nbsp;/&nbsp;<kbd>→</kbd> | **Go to line start or end** | Add <kbd>⇧</kbd> to select the text |
+| 7 | <kbd>⌥</kbd>&nbsp;<kbd>←</kbd>&nbsp;/&nbsp;<kbd>→</kbd> | **Move one word at a time** | Add <kbd>⇧</kbd> to select the text |
+| 8 | <kbd>⇧</kbd>&nbsp;<kbd>⌘</kbd>&nbsp;<kbd>4</kbd> | **Screenshot an area** | Add <kbd>⌃</kbd> to copy it instead of saving a file |
+| 9 | <kbd>⇧</kbd>&nbsp;<kbd>⌘</kbd>&nbsp;<kbd>.</kbd> | **Show or hide hidden files** | Find `.gitignore` or `.env` in Finder |
+| 10 | <kbd>⌥</kbd>&nbsp;<kbd>⌘</kbd>&nbsp;<kbd>Esc</kbd> | **Force quit an app** | Close an app that has frozen |
+
+---
+
+<div align="center">
+<sub>These are the default shortcuts in macOS and in IntelliJ IDEA's macOS keymap.<br>See the full lists from <a href="https://www.jetbrains.com/help/idea/reference-keymap-mac-default.html">JetBrains</a> and <a href="https://support.apple.com/en-us/102650">Apple</a>.</sub>
+</div>
